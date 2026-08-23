@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Almaviva Sniper",
+  "version": "1.0",
+  "description": "أداة مساعدة لحجز مواعيد ألمافيفا",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["*://egy.almaviva-visa.it/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://egy.almaviva-visa.it/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
